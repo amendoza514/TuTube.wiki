@@ -75,5 +75,5 @@
  * index on `user_id, unique: true`
  * index on `creator_id, unique: true`
  * `user_id` references `users`
- * `creator_id` references `videos`
-_^not sure how to setup subscribers since both will point to users and will have a self-pointing association_
+ * `creator_id` references `users`
+_(not sure how to setup subscribers since both will point to users and will have a self-pointing association)_
