@@ -63,16 +63,16 @@
  * `user_id` references `users`
  * `video_id` references `videos`
 
-### `subscribe`
+### `subscribes`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
-| `video_id`     | integer    | not null, indexed, foreign key |
+| `creator_id`     | integer    | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
  * index on `user_id, unique: true`
- * index on `video_id, unique: true`
+ * index on `creator_id, unique: true`
  * `user_id` references `users`
- * `video_id` references `videos`
+ * `creator_id` references `videos`
