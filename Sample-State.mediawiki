@@ -51,7 +51,10 @@
    },
 
   ui: {
-    loading: true/false
+    loading: true/false,
+    currentVideoId: 1,
+    nextVideoId: 2,
+  },
   },
   errors: {
     login: ["Incorrect username/password combination, try again"],
