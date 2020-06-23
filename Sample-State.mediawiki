@@ -4,18 +4,13 @@
       1: {
         id: 1,
         username: "red_macaw",
-        uploadedVideoIds: [1, 3],
-        likedIds: [1],    
-        commentIds: [1, 2],  
-        subscribedIds: [1, 2, 3]     
+        email: "red@macaw.com"    
+     
       },
       2: {
         id: 1,
         username: "orange_macaw",
-        uploadedVideoIds: [2, 4],
-        likedIds: [2],    
-        commentIds: [3, 4],  
-        subscribedIds: [4, 5]     
+        email: "orange@macaw.com"    
       }
     },
   },
@@ -23,16 +18,20 @@
       1: {
         id: 1,
         title: "yellowbirds like yellow-berries",
-        uploaderId: 11,
-        likerIds: [11,25],
-        commenterIds: [11,25]
+        description: "yellow berries are well liked by the yellowbird",
+        category: "Education",
+        comment_visibility: True,
+        video_visibility: True,
+        video_url: "https://www.youtube.com/watch?v=asdfiklowie"
       },
       2: {
         id: 2,
         title: "orange-birds also like pink potatoes",
-        uploaderId: 25,
-        likerIds: [],
-        commenterIds: [5, 7],
+        description: "pink berries are not well liked by the orange-bird",
+        category: "Education",
+        comment_visibility: False,
+        video_visibility: True,
+        video_url: "https://www.youtube.com/watch?v=sdfasddcASWfs"
       },
     },
  comments: {
