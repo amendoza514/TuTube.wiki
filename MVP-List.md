@@ -17,11 +17,12 @@ All users can view videos
 * Logged in users can comment on videos
 * Logged in users can 'like' or 'dislike' comments
 
-**6. Subscribes (1 day)**
+**6. Search Videos (1 day)**
+* Users can search for other videos through a search bar
+
+**7. Subscribes (2 days)**
 * Logged in users can subscribe to channels
 * Logged in users can view index of subscribed channels
 
-**7. Search Videos (2 days)**
-* Users can search for other videos through a search bar
 
 **8. Production README **
