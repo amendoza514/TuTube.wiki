@@ -37,14 +37,10 @@
  comments: {
       1: {
         id: 1,
-        authorId: 2,
-        videoId: 2,
         content: "This is bad. This is real bad.",
       },
       2: {
         id: 2,
-        authorId: 3,
-        songId: 4,
         body: "Excellent craftsmanship, beautiful wood staining",
       },
    },
@@ -56,9 +52,8 @@
   },
   },
   errors: {
-    login: ["Incorrect username/password combination, try again"],
-    comments: ["Comments cannot be blank"],
-    videoTitle: ["Video tile cannot be blank"],
+    session: ["Incorrect username/password combination, try again"],
+    video: ["Invalid video configuration"],
   },
   session: { currentUserId: 25 }
 }
