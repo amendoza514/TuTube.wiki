@@ -8,14 +8,12 @@
 ### Routes
 
 * `/`
-   * `Splash`
+   * `Videoindex`
+       * `VideoIndexItem`
 * `/login`
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* `/mainFeed`
-   * `VideoIndex`
-      * `VideoIndexItem`
 * `/users/:userId`
    * `ProfileComponent`
    * `VideoIndex`
