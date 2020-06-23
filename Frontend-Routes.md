@@ -14,11 +14,11 @@
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* `/users/:userId`
-   * `ProfileComponent`
-   * `VideoIndex`
-       * `VideoIndexItem`
 * `/videos/:videoId`
    * `VideoShow`
        * `CommentIndex`
           * `CommentIndexItem`
+* `/users/:userId`
+   * `ProfileComponent`
+   * `VideoIndex`
+       * `VideoIndexItem`
