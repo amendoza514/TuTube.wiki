@@ -18,8 +18,10 @@
    * `VideoShow`
        * `CommentIndex`
           * `CommentIndexItem`
+
 * `/search/searchQuery`
-   * `VideoShow`
+   * `VideoIndex`
+
 
 * `/uploads/`
    * `VideoIndex`
