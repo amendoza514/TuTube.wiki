@@ -20,6 +20,11 @@
           * `CommentIndexItem`
 * `/search/searchQuery`
    * `VideoShow`
+
+* `/uploads/`
+   * `VideoIndex`
+        * `VideoIndexItem`
+ 
  
 * `/users/:userId`
    * `ProfileComponent`
