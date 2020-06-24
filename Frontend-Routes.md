@@ -20,7 +20,7 @@
        * `CommentIndex`
           * `CommentIndexItem`
 
-* `/search/searchQuery`
+* `/search/searchItem`
    * `VideoIndex`
 
 
