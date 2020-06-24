@@ -20,9 +20,10 @@ All users can view videos
 **6. Search Videos (1 day)**
 * Users can search for other videos through a search bar
 
-**7. Subscribes (2 days)**
+**7. Production README**
+
+## Bonus Features
+
+**Subscribes **
 * Logged in users can subscribe to channels
 * Logged in users can view index of subscribed channels
-
-
-**8. Production README **
