@@ -18,6 +18,7 @@
       1: {
         id: 1,
         title: "yellowbirds like yellow-berries",
+        userId: 1,
         description: "yellow berries are well liked by the yellowbird",
         category: "Education",
         comment_visibility: True,
@@ -27,6 +28,7 @@
       2: {
         id: 2,
         title: "orange-birds also like pink potatoes",
+        userId: 3,
         description: "pink berries are not well liked by the orange-bird",
         category: "Education",
         comment_visibility: False,
@@ -37,10 +39,14 @@
  comments: {
       1: {
         id: 1,
+        userId: 3,
+        videoId: 1,
         content: "This is bad. This is real bad.",
       },
       2: {
         id: 2,
+        userId: 1,
+        videoId: 2,
         body: "Excellent craftsmanship, beautiful wood staining",
       },
    },
