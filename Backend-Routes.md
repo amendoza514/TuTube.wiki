@@ -15,6 +15,7 @@
 ### videos
 
 * `GET / api/videos/:id` - returns video page
+* `GET / api/videos/searchItem` - returns video search index page
 * `POST / api/videos` - creates a new video
 * `DELETE / api/videos/:id` - deletes a video
 * `PATCH / api/videos/:id` - edits a video
