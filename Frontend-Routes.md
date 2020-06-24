@@ -4,6 +4,7 @@
   * `App`
       * `NavBar`
       * `Main Component`
+      * `Modal`
 ***
 ### Routes
 
