@@ -15,7 +15,7 @@
 ### videos
 
 * `GET / api/videos/:id` - returns video page
-* `GET / api/videos/searchItem` - returns video search index page
+* `GET / api/videos/:searchItem` - returns video search index page
 * `POST / api/videos` - creates a new video
 * `DELETE / api/videos/:id` - deletes a video
 * `PATCH / api/videos/:id` - edits a video
@@ -28,12 +28,15 @@
 
 ### likes
 
-* `POST / api/likes` - create a new video like
-* `DELETE / api/likes/:id` - delete a video like
-* `POST / api/comments/:comment_id/likes` - create a new comment like
-* `DELETE / api/comments/:comment_id/likes/:id` - delete a comment like
+* `POST / api/likes` - create a new like
+* `DELETE / api/likes/:id` - delete a like
 
-### subscribe
+### dislikes
 
-* `POST / api/subscribe` - create a new subscribe action through video
-* `DELETE / api/subscribe/:id` - remove a subscribe through video
+* `POST / api/dislikes` - create a new dislike
+* `DELETE / api/dislikes/:id` - delete a dislike
+
+### subscribes
+
+* `POST / api/subscribes` - create a new subscribe action through video
+* `DELETE / api/subscribes/:id` - remove a subscribe through video
