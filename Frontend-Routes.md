@@ -18,6 +18,9 @@
    * `VideoShow`
        * `CommentIndex`
           * `CommentIndexItem`
+* `/search/searchQuery`
+   * `VideoShow`
+ 
 * `/users/:userId`
    * `ProfileComponent`
    * `VideoIndex`
