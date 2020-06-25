@@ -29,9 +29,9 @@
 | `video_visibility`   | string    | not null                      |
 | `updated_at`         | datetime  | not null                      |
 | `created_at`         | datetime  | not null                      |
- * index on `user_id, unique: true`
+ * index on `user_id,`
  * `user_id` references `users`
- * index on `title, unique: true`
+ * index on `title`
 
 
 
@@ -45,8 +45,8 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
- * index on `user_id, unique: true`
- * index on `video_id, unique: true`
+ * index on `user_id`
+ * index on `video_id`
  * `user_id` references `users`
 
 ### `likes`
@@ -54,12 +54,14 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
+| `likeable_id`     | integer   | not null, indexed, foreign key |
+| `likeable_type`     | string   | not null |
 | `video_id`     | integer    | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
- * index on `user_id, unique: true`
  * index on `video_id, unique: true`
+ * index on `[likeable_id, user_id, likeable_type], unique: true`
  * `user_id` references `users`
  * `video_id` references `videos`
 
@@ -69,11 +71,13 @@
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `video_id`     | integer    | not null, indexed, foreign key |
+| `dislikeable_id`     | integer   | not null, indexed, foreign key |
+| `dislikeable_type`     | string   | not null |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
- * index on `user_id, unique: true`
  * index on `video_id, unique: true`
+ * index on `[dislikeable_id, user_id, dislikeable_type], unique: true`
  * `user_id` references `users`
  * `video_id` references `videos`
 
@@ -86,7 +90,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
- * index on `user_id, unique: true`
- * index on `creator_id, unique: true`
+ * index on `creator_id`
  * `user_id` references `users`
  * `creator_id` references `users`
+ *index on `[user_id, creator_id], unique: true`
