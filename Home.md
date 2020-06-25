@@ -1,7 +1,7 @@
 ## Welcome to the TuTube wiki!
 
 ***
-TuTube Live[TuTube Live](https://tutube-fsp.herokuapp.com/#/)
+[TuTube Live](https://tutube-fsp.herokuapp.com/#/)
 
 
 * [Backend Routes](https://github.com/amendoza514/TuTube/wiki/Backend-Routes)
