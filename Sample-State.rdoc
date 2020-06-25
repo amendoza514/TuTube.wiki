@@ -5,7 +5,6 @@
         id: 1,
         username: "red_macaw",
         email: "red@macaw.com"    
-     
       },
       2: {
         id: 1,
@@ -13,7 +12,6 @@
         email: "orange@macaw.com"    
       }
     },
-  },
  videos: {
       1: {
         id: 1,
@@ -48,14 +46,14 @@
         userId: 1,
         videoId: 2,
         body: "Excellent craftsmanship, beautiful wood staining",
-      },
+       },
+     },
    },
-
   ui: {
     loading: true/false,
     currentVideoId: 1,
     nextVideoId: 2,
-  },
+    },
   },
   errors: {
     session: ["Incorrect username/password combination, try again"],
